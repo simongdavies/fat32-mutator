@@ -1,0 +1,9 @@
+[package]
+name = "fat32-mutator"
+version = "0.1.0"
+edition = "2021"
+description = "A tool to randomly mutate files in a FAT32 image"
+
+[dependencies]
+fatfs = "0.3"
+rand = "0.8"
