@@ -6,4 +6,4 @@ description = "A tool to randomly mutate files in a FAT32 image"
 
 [dependencies]
 fatfs = "0.3"
-rand = "0.8"
+rand = "0.9"
